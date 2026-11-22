@@ -1,3 +1,6 @@
+> **Archived:** This repository contains InvoiceSorter AI v1 (the Windows desktop app) and is no longer maintained.
+> InvoiceSorter AI v2 is now offered as a separate product.
+
 # Invoice-AI
 
 A Flask-based PDF and text file analyzer.  
